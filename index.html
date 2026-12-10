@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,8 +6,8 @@
 <meta name="theme-color" content="#080d1b">
 <meta name="description" content="Christian Tuyizere — AI Engineer and Software Developer in Kigali, Rwanda.">
 <title>Christian Tuyizere | AI Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link href="https://googleapis.com" rel="stylesheet">
 
 <style>
 :root {
@@ -120,13 +119,24 @@ section{padding:90px 0}
 .skill p,.project p{font-size:.88rem;color:var(--muted);margin-top:12px}
 .projects{grid-template-columns:repeat(3,1fr)}
 .project-art{
-  height:145px;display:grid;place-items:center;
+  height:175px;display:grid;place-items:center;
   background:radial-gradient(circle,#244b70,#101b31);
   border-radius:14px;margin-bottom:20px;
+  overflow:hidden;
 }
 .project-art svg{width:110px;height:110px}
+.project-art iframe{width:100%;height:100%;border:0}
 .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
 .tag{font-size:.72rem;color:#b7d5ff;background:#23405d;padding:5px 10px;border-radius:20px}
+.watch-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:18px;padding:9px 16px;
+  border-radius:25px;font-size:.82rem;font-weight:700;
+  color:#07101f;
+  background:linear-gradient(110deg,var(--cyan),var(--blue));
+  transition:.3s;
+}
+.watch-btn:hover{transform:translateY(-2px)}
 .award{
   display:grid;grid-template-columns:.7fr 1.3fr;
   align-items:center;gap:30px;
@@ -207,6 +217,8 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 </div>
 
 <div class="art reveal">
+<div class="floating float1">✦ AI Solutions</div>
+<div class="floating float2">◈ Creative Tech</div>
 <svg viewBox="0 0 500 380" role="img" aria-label="Abstract AI neural network illustration">
 <defs>
 <radialGradient id="orb"><stop stop-color="#7cf0e7"/><stop offset=".5" stop-color="#4e9dff" stop-opacity=".5"/><stop offset="1" stop-color="#7969ef" stop-opacity="0"/></radialGradient>
@@ -221,166 +233,34 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 </g>
 <g fill="#83f0e7">
 <circle cx="250" cy="185" r="13"/>
-<circle cx="90" cy="80" r="7"/>
+<circle cx="90" cy="80" r="8"/>
+<circle cx="370" cy="70" r="8"/>
 <circle cx="50" cy="200" r="7"/>
-<circle cx="160" cy="320" r="7"/>
-<circle cx="370" cy="70" r="7"/>
 <circle cx="450" cy="200" r="7"/>
-<circle cx="350" cy="320" r="7"/>
+<circle cx="160" cy="320" r="8"/>
+<circle cx="350" cy="320" r="8"/>
 </g>
-<text x="30" y="35" fill="#dcecff">IDEAS</text>
-<text x="355" y="35" fill="#dcecff">INTELLIGENCE</text>
-<text x="360" y="360" fill="#dcecff">IMPACT</text>
 </svg>
-<div class="floating float1">✧ AI-powered ideas</div>
-<div class="floating float2">⌘ Human-centred technology</div>
 </div>
 </header>
 
-<section id="about">
-<div class="container">
+<section class="container" id="about">
 <div class="kicker">ABOUT ME</div>
-<h2 class="section-title">Technology with <span class="gradient">purpose.</span></h2>
-<p class="intro">I enjoy exploring how intelligent systems and thoughtful software can solve meaningful problems and make complex ideas easier to use.</p>
+<h2 class="section-title">Bridging engineering and creative storytelling.</h2>
 <div class="about-grid">
-<div class="card">
-<h3>Engineer. Creator. Problem solver.</h3>
-<p>My work brings together artificial intelligence, software development and digital storytelling. I'm interested in building practical tools for small business, cybersecurity, energy management and education.</p>
-<p>I also explore the creative possibilities of AI through film and digital content, combining technology with visual storytelling.</p>
+<div class="card reveal">
+<h3>Who I Am</h3>
+<p>Based in Kigali, Rwanda, I focus on building intelligent software systems that solve real-world problems while exploring the creative frontier of generative AI in film and visual storytelling.</p>
+<p>From developing automated tools and digital platforms to producing award-winning AI short films, my goal is to make technology accessible, meaningful, and human-centered.</p>
 </div>
-<div class="stats">
-<div class="card stat"><strong>AI</strong><span>Intelligent applications</span></div>
-<div class="card stat"><strong>Software</strong><span>Digital solutions</span></div>
-<div class="card stat"><strong>Film</strong><span>AI-assisted storytelling</span></div>
-<div class="card stat"><strong>Rwanda</strong><span>Based in Kigali</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section id="expertise">
-<div class="container">
-<div class="kicker">WHAT I WORK WITH</div>
-<h2 class="section-title">Areas of <span class="gradient">exploration.</span></h2>
-<p class="intro">A cross-disciplinary approach to building and communicating technology.</p>
-<div class="skills">
-<div class="skill reveal"><div class="icon">✧</div><h3>Artificial Intelligence</h3><p>Exploring AI-powered tools, intelligent workflows and useful applications.</p></div>
-<div class="skill reveal"><div class="icon">⌘</div><h3>Software Development</h3><p>Turning ideas into practical and accessible digital experiences.</p></div>
-<div class="skill reveal"><div class="icon">◈</div><h3>Cybersecurity</h3><p>Interested in safer systems, security awareness and responsible technology.</p></div>
-<div class="skill reveal"><div class="icon">▶</div><h3>AI Film & Digital Content</h3><p>Using creative technology to develop visual stories and digital media.</p></div>
+<div class="card stats reveal">
+<div class="stat"><strong>AI</strong><span>Engineering &amp; Agents</span></div>
+<div class="stat"><strong>Web</strong><span>Full-Stack Platforms</span></div>
+<div class="stat"><strong>Film</strong><span>Generative Visuals</span></div>
+<div class="stat"><strong>2026</strong><span>Silver Prize Winner</span></div>
 </div>
 </div>
 </section>
 
-<section id="work">
-<div class="container">
-<div class="kicker">AREAS OF INTEREST</div>
-<h2 class="section-title">Ideas aimed at <span class="gradient">real impact.</span></h2>
-<p class="intro">Problem spaces that inspire my work and exploration.</p>
-<div class="projects">
-<div class="project reveal">
-<div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<rect x="10" y="10" width="100" height="100" rx="12" stroke="#68a7ff" stroke-width="2"/>
-<path d="M28 90V65h14v25M52 90V45h14v45M76 90V28h14v62" stroke="#62e3e5" stroke-width="5"/>
-</svg>
-</div>
-<h3>AI for small business</h3>
-<p>Exploring accessible AI tools that can help small businesses work smarter and make better use of information.</p>
-<div class="tags"><span class="tag">AI applications</span><span class="tag">Productivity</span></div>
-</div>
-
-<div class="project reveal">
-<div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<path d="M60 8 105 27v30c0 25-17 43-45 55C32 100 15 82 15 57V27L60 8Z" stroke="#62e3e5" stroke-width="3"/>
-<path d="m38 59 15 15 30-33" stroke="#62e3e5" stroke-width="5"/>
-</svg>
-</div>
-<h3>Cybersecurity & trust</h3>
-<p>Interested in practical approaches to digital safety, secure experiences and responsible use of technology.</p>
-<div class="tags"><span class="tag">Security</span><span class="tag">Digital trust</span></div>
-</div>
-
-<div class="project reveal">
-<div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<rect x="10" y="15" width="100" height="90" rx="12" stroke="#a78bfa" stroke-width="3"/>
-<path d="m48 38 35 22-35 22V38Z" fill="#62e3e5"/>
-<circle cx="60" cy="60" r="48" stroke="#68a7ff" stroke-dasharray="5 6"/>
-</svg>
-</div>
-<h3>AI film & storytelling</h3>
-<p>Creating AI-assisted visual content and exploring new ways to bring stories to life through technology.</p>
-<div class="tags"><span class="tag">Creative AI</span><span class="tag">Digital media</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section id="recognition">
-<div class="container">
-<div class="award reveal">
-<div class="medal">🏅</div>
-<div>
-<div class="kicker">RECOGNITION · 2026</div>
-<h2>Silver Prize — AI Digital Content Contest</h2>
-<p>Recognised for the AI-generated video <em>The Hills Remember</em> in the 2026 AI Digital Content Contest hosted by the Embassy of the Republic of Korea in Rwanda.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="contact">
-<div class="container">
-<div class="contact reveal">
-<div>
-<div class="kicker">START A CONVERSATION</div>
-<h2>Have an idea worth <span class="gradient">building?</span></h2>
-<p>I'm open to connecting with people interested in AI, software, creative technology and meaningful digital projects.</p>
-</div>
-<a class="btn primary" href="mailto:YOUR_EMAIL@example.com?subject=Hello%20Christian">Email me ↗</a>
-</div>
-</div>
-</section>
-
-<footer>
-<div class="container footer">
-<span>© <span id="year"></span> Christian Tuyizere · Kigali, Rwanda</span>
-<div class="socials">
-<a href="https://www.linkedin.com/in/christian-tuyizere-a89633289/" target="_blank">LinkedIn</a>
-<a href="https://github.com/christian-tuyizere" target="_blank">GitHub</a>
-<a href="#home">Back to top ↑</a>
-</div>
-</div>
-</footer>
-
-<script>
-const menuBtn=document.getElementById("menuBtn");
-const navLinks=document.getElementById("navLinks");
-
-menuBtn.addEventListener("click",()=>{
-  navLinks.classList.toggle("open");
-});
-
-navLinks.querySelectorAll("a").forEach(link=>{
-  link.addEventListener("click",()=>{
-    navLinks.classList.remove("open");
-  });
-});
-
-document.getElementById("year").textContent=new Date().getFullYear();
-
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-</script>
-</body>
-</html>
+<section class="container" id="expertise">
+<div class="kicker">EXPERTISE</div>
