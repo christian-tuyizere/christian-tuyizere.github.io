@@ -55,7 +55,7 @@ nav{
 }
 .secondary{border:1px solid var(--line)}
 .btn:hover{transform:translateY(-3px)}
-.menu{display:none;background:transparent;color:white;border:1px solid var(--line);padding:9px;border-radius:10px}
+.menu{display:none;background:transparent;color:white;border:1px solid var(--line);padding:9px;border-radius:10px;cursor:pointer}
 .hero{
   min-height:680px;display:grid;
   grid-template-columns:1fr 1fr;
@@ -71,7 +71,7 @@ h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2}
 h1{font-size:clamp(3rem,6vw,5.5rem);margin:25px 0}
 .gradient{
   background:linear-gradient(100deg,#fff,var(--cyan),#a78bfa);
-  color:transparent;background-clip:text;
+  color:transparent;background-clip:text;-webkit-background-clip:text;
 }
 .hero p{color:var(--muted);font-size:1.1rem;max-width:570px}
 .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
@@ -89,6 +89,7 @@ h1{font-size:clamp(3rem,6vw,5.5rem);margin:25px 0}
   border:1px solid #36516e;
   border-radius:14px;padding:13px 18px;
   box-shadow:0 15px 35px #0006;
+  font-size:.88rem;font-weight:600;
 }
 .float1{top:-22px;right:-15px}
 .float2{bottom:-22px;left:-15px}
@@ -103,7 +104,7 @@ section{padding:90px 0}
   padding:28px;border-radius:22px;
 }
 .card p{color:var(--muted);margin-top:14px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;align-items:center}
 .stat strong{display:block;font:800 1.8rem Manrope;color:var(--cyan)}
 .stat span{color:var(--muted);font-size:.85rem}
 .skills,.projects{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-top:38px}
@@ -112,6 +113,7 @@ section{padding:90px 0}
   border:1px solid var(--line);
   border-radius:20px;padding:23px;
   transition:.3s;
+  display:flex;flex-direction:column;
 }
 .skill:hover,.project:hover{transform:translateY(-6px);border-color:var(--cyan)}
 .icon{font-size:2rem;color:var(--cyan);margin-bottom:15px}
@@ -119,7 +121,7 @@ section{padding:90px 0}
 .skill p,.project p{font-size:.88rem;color:var(--muted);margin-top:12px}
 .projects{grid-template-columns:repeat(3,1fr)}
 .project-art{
-  height:175px;display:grid;place-items:center;
+  height:185px;display:grid;place-items:center;
   background:radial-gradient(circle,#244b70,#101b31);
   border-radius:14px;margin-bottom:20px;
   overflow:hidden;
@@ -131,20 +133,20 @@ section{padding:90px 0}
 .watch-btn{
   display:inline-flex;align-items:center;gap:6px;
   margin-top:18px;padding:9px 16px;
-  border-radius:25px;font-size:.82rem;font-weight:700;
+  border-radius:20px;font-size:.82rem;font-weight:700;
   color:#07101f;
   background:linear-gradient(110deg,var(--cyan),var(--blue));
-  transition:.3s;
+  transition:.3s;align-self:flex-start;
 }
 .watch-btn:hover{transform:translateY(-2px)}
 .award{
-  display:grid;grid-template-columns:.7fr 1.3fr;
-  align-items:center;gap:30px;
+  display:grid;grid-template-columns:.4fr 1.6fr;
+  align-items:center;gap:30px;margin-top:35px;
   padding:35px;border-radius:25px;
   background:linear-gradient(120deg,#282b3b,#142440);
   border:1px solid #756344;
 }
-.medal{font-size:100px;text-align:center}
+.medal{font-size:90px;text-align:center}
 .award p{color:var(--muted);margin-top:15px}
 .contact{
   display:flex;align-items:center;
@@ -196,7 +198,7 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 <a href="#contact">Contact</a>
 </div>
 <a class="btn primary nav-cta" href="#contact">Let's connect ↗</a>
-<button class="menu" id="menuBtn">☰</button>
+<button class="menu" id="menuBtn" aria-label="Toggle Menu">☰</button>
 </nav>
 </div>
 
@@ -217,8 +219,8 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 </div>
 
 <div class="art reveal">
-<div class="floating float1">✦ AI Solutions</div>
-<div class="floating float2">◈ Creative Tech</div>
+<div class="floating float1">✦ AI Engineering</div>
+<div class="floating float2">◈ Creative AI</div>
 <svg viewBox="0 0 500 380" role="img" aria-label="Abstract AI neural network illustration">
 <defs>
 <radialGradient id="orb"><stop stop-color="#7cf0e7"/><stop offset=".5" stop-color="#4e9dff" stop-opacity=".5"/><stop offset="1" stop-color="#7969ef" stop-opacity="0"/></radialGradient>
@@ -249,18 +251,11 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 <h2 class="section-title">Bridging engineering and creative storytelling.</h2>
 <div class="about-grid">
 <div class="card reveal">
-<h3>Who I Am</h3>
-<p>Based in Kigali, Rwanda, I focus on building intelligent software systems that solve real-world problems while exploring the creative frontier of generative AI in film and visual storytelling.</p>
-<p>From developing automated tools and digital platforms to producing award-winning AI short films, my goal is to make technology accessible, meaningful, and human-centered.</p>
+<h3>Building for impact</h3>
+<p>Based in Kigali, Rwanda, I design and develop intelligent software applications that solve real-world problems while pushing the boundaries of generative AI in film and visual media.</p>
+<p>Whether architecting machine learning tools or directing AI-assisted narratives, my focus is on crafting technology that is practical, accessible, and deeply human.</p>
 </div>
 <div class="card stats reveal">
-<div class="stat"><strong>AI</strong><span>Engineering &amp; Agents</span></div>
-<div class="stat"><strong>Web</strong><span>Full-Stack Platforms</span></div>
-<div class="stat"><strong>Film</strong><span>Generative Visuals</span></div>
-<div class="stat"><strong>2026</strong><span>Silver Prize Winner</span></div>
-</div>
-</div>
-</section>
-
-<section class="container" id="expertise">
-<div class="kicker">EXPERTISE</div>
+<div class="stat"><strong>AI</strong><span>Engineering &amp; ML</span></div>
+<div class="stat"><strong>Full-Stack</strong><span>Web &amp; Mobile Apps</span></div>
+<div class="stat"><strong>Film</strong><span>Generative Media</span></div>
