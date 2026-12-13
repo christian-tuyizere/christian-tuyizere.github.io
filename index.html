@@ -5,8 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d1b">
-<meta name="description" content="Christian Tuyizere — AI Engineer specializing in Machine Learning and Deep Learning in Kigali, Rwanda.">
-<title>Christian Tuyizere | AI Engineer</title>
+<meta name="description" content="Christian Tuyizere — Machine Learning and Deep Learning practitioner specializing in Artificial Intelligence, NLP and intelligent systems in Kigali, Rwanda.">
+<title>Christian Tuyizere | Machine Learning & Deep Learning</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -127,6 +128,14 @@ section{padding:90px 0}
 .project-art svg{width:110px;height:110px}
 .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
 .tag{font-size:.72rem;color:#b7d5ff;background:#23405d;padding:5px 10px;border-radius:20px}
+.project-link{
+  display:inline-block;
+  margin-top:16px;
+  color:var(--cyan);
+  font-weight:700;
+  font-size:.85rem;
+}
+.project-link:hover{color:white}
 .award{
   display:grid;grid-template-columns:.7fr 1.3fr;
   align-items:center;gap:30px;
@@ -175,9 +184,13 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 </head>
 
 <body>
+
+<!-- NAVIGATION -->
+
 <div class="nav-wrap">
 <nav class="container">
 <a class="logo" href="#home">CHRISTIAN<span>.</span></a>
+
 <div class="nav-links" id="navLinks">
 <a href="#about">About</a>
 <a href="#expertise">Expertise</a>
@@ -185,40 +198,54 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 <a href="#recognition">Recognition</a>
 <a href="#contact">Contact</a>
 </div>
+
 <a class="btn primary nav-cta" href="#contact">Let's connect ↗</a>
 <button class="menu" id="menuBtn">☰</button>
 </nav>
 </div>
 
+<!-- HERO -->
+
 <header class="container hero" id="home">
+
 <div class="reveal">
-<div class="eyebrow">AI ENGINEER · MACHINE LEARNING &amp; DEEP LEARNING</div>
-<h1>Turning bold ideas into <span class="gradient">useful technology.</span></h1>
-<p>I'm <strong>Christian Tuyizere</strong>, an AI Engineer and Software Developer based in Kigali, Rwanda. I build practical technology solutions and create AI-assisted films and digital content.</p>
+
+<div class="eyebrow">MACHINE LEARNING · DEEP LEARNING · APPLIED AI</div>
+
+<h1>Turning data into <span class="gradient">intelligent solutions.</span></h1>
+
+<p>I'm <strong>Christian Tuyizere</strong>, an Artificial Intelligence practitioner based in Kigali, Rwanda. My focus is Machine Learning, Deep Learning and intelligent systems. I work with data-driven approaches to explore how machines can learn, recognize patterns and solve real-world problems.</p>
+
 <div class="actions">
-<a class="btn primary" href="#work">Explore my work ↗</a>
-<a class="btn secondary" href="#about">Discover my story</a>
+<a class="btn primary" href="#work">Explore my AI projects ↗</a>
+<a class="btn secondary" href="#about">Discover my journey</a>
 </div>
+
 <div class="facts">
 <span>⌖ Kigali, Rwanda</span>
-<span>✦ Artificial Intelligence</span>
-<span>◈ Digital storytelling</span>
+<span>✦ Machine Learning & Deep Learning</span>
+<span>◈ Artificial Intelligence</span>
 </div>
+
 </div>
 
 <div class="art reveal">
+
 <svg viewBox="0 0 500 380" role="img" aria-label="Abstract AI neural network illustration">
 <defs>
 <radialGradient id="orb"><stop stop-color="#7cf0e7"/><stop offset=".5" stop-color="#4e9dff" stop-opacity=".5"/><stop offset="1" stop-color="#7969ef" stop-opacity="0"/></radialGradient>
 <linearGradient id="line"><stop stop-color="#65e6e4"/><stop offset="1" stop-color="#8b83ff"/></linearGradient>
 </defs>
+
 <circle cx="250" cy="185" r="140" fill="url(#orb)"/>
+
 <g stroke="url(#line)" stroke-width="2" fill="none">
 <path d="M250 185 90 80 50 200 160 320 250 185 370 70 450 200 350 320 250 185"/>
 <path d="M90 80 370 70M50 200 450 200M160 320 350 320M90 80 350 320"/>
 <circle cx="250" cy="185" r="90" stroke-dasharray="5 9"/>
 <circle cx="250" cy="185" r="140" stroke-dasharray="3 12"/>
 </g>
+
 <g fill="#83f0e7">
 <circle cx="250" cy="185" r="13"/>
 <circle cx="90" cy="80" r="7"/>
@@ -228,137 +255,276 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 <circle cx="450" cy="200" r="7"/>
 <circle cx="350" cy="320" r="7"/>
 </g>
+
 <text x="30" y="35" fill="#dcecff">IDEAS</text>
 <text x="355" y="35" fill="#dcecff">INTELLIGENCE</text>
 <text x="360" y="360" fill="#dcecff">IMPACT</text>
 </svg>
-<div class="floating float1">✧ AI-powered ideas</div>
-<div class="floating float2">⌘ Human-centred technology</div>
+
+<div class="floating float1">✧ Machine Learning</div>
+<div class="floating float2">⌘ Neural Networks & AI</div>
+
 </div>
 </header>
 
+<!-- ABOUT -->
+
 <section id="about">
 <div class="container">
+
 <div class="kicker">ABOUT ME</div>
-<h2 class="section-title">Technology with <span class="gradient">purpose.</span></h2>
-<p class="intro">I enjoy exploring how intelligent systems and thoughtful software can solve meaningful problems and make complex ideas easier to use.</p>
+
+<h2 class="section-title">Understanding how machines <span class="gradient">learn.</span></h2>
+
+<p class="intro">I am interested in the science and engineering behind intelligent systems: how algorithms learn from data, how neural networks recognize complex patterns and how these capabilities can be applied to meaningful problems.</p>
+
 <div class="about-grid">
+
 <div class="card">
-<h3>Engineer. Creator. Problem solver.</h3>
-<p>My work brings together artificial intelligence, software development and digital storytelling. I'm interested in building practical tools for small business, cybersecurity, energy management and education.</p>
-<p>I also explore the creative possibilities of AI through film and digital content, combining technology with visual storytelling.</p>
+
+<h3>Machine Learning. Deep Learning. Problem Solving.</h3>
+
+<p>My work and learning journey focus on Artificial Intelligence, with particular interest in machine learning algorithms, neural networks, data processing and model development.</p>
+
+<p>Through practical projects, I explore how intelligent systems can address challenges in education, business operations and information processing.</p>
+
+<p>I am particularly interested in applied AI research, developing stronger technical foundations and understanding how machine learning models can move from experimentation to useful real-world applications.</p>
+
 </div>
+
 <div class="stats">
-<div class="card stat"><strong>AI</strong><span>Intelligent applications</span></div>
-<div class="card stat"><strong>Software</strong><span>Digital solutions</span></div>
-<div class="card stat"><strong>Film</strong><span>AI-assisted storytelling</span></div>
-<div class="card stat"><strong>Rwanda</strong><span>Based in Kigali</span></div>
+
+<div class="card stat">
+<strong>ML</strong>
+<span>Machine Learning</span>
+</div>
+
+<div class="card stat">
+<strong>DL</strong>
+<span>Deep Learning</span>
+</div>
+
+<div class="card stat">
+<strong>NLP</strong>
+<span>Natural Language Processing</span>
+</div>
+
+<div class="card stat">
+<strong>AI</strong>
+<span>Intelligent Systems</span>
+</div>
+
 </div>
 </div>
 </div>
 </section>
+
+<!-- EXPERTISE -->
 
 <section id="expertise">
 <div class="container">
+
 <div class="kicker">WHAT I WORK WITH</div>
-<h2 class="section-title">Areas of <span class="gradient">exploration.</span></h2>
-<p class="intro">A cross-disciplinary approach to building and communicating technology.</p>
+
+<h2 class="section-title">Areas of <span class="gradient">technical focus.</span></h2>
+
+<p class="intro">A focused approach to understanding machine intelligence and developing practical AI applications.</p>
+
 <div class="skills">
-<div class="skill reveal"><div class="icon">✧</div><h3>Artificial Intelligence</h3><p>Exploring AI-powered tools, intelligent workflows and useful applications.</p></div>
-<div class="skill reveal"><div class="icon">⌘</div><h3>Software Development</h3><p>Turning ideas into practical and accessible digital experiences.</p></div>
-<div class="skill reveal"><div class="icon">◈</div><h3>Cybersecurity</h3><p>Interested in safer systems, security awareness and responsible technology.</p></div>
-<div class="skill reveal"><div class="icon">▶</div><h3>AI Film & Digital Content</h3><p>Using creative technology to develop visual stories and digital media.</p></div>
+
+<div class="skill reveal">
+<div class="icon">✧</div>
+<h3>Machine Learning</h3>
+<p>Exploring supervised and unsupervised learning, classification, prediction and data-driven model development.</p>
+</div>
+
+<div class="skill reveal">
+<div class="icon">◉</div>
+<h3>Deep Learning</h3>
+<p>Developing an understanding of neural network architectures, representation learning and deep learning applications.</p>
+</div>
+
+<div class="skill reveal">
+<div class="icon">⌘</div>
+<h3>Natural Language Processing</h3>
+<p>Text processing, information retrieval, TF-IDF and intelligent question-answering systems.</p>
+</div>
+
+<div class="skill reveal">
+<div class="icon">◈</div>
+<h3>Data Science & Model Evaluation</h3>
+<p>Data preprocessing, feature engineering, classification and evaluating predictive model performance.</p>
+</div>
+
 </div>
 </div>
 </section>
+
+<!-- PROJECTS -->
 
 <section id="work">
 <div class="container">
-<div class="kicker">AREAS OF INTEREST</div>
-<h2 class="section-title">Ideas aimed at <span class="gradient">real impact.</span></h2>
-<p class="intro">Problem spaces that inspire my work and exploration.</p>
+
+<div class="kicker">SELECTED PROJECTS</div>
+
+<h2 class="section-title">Building AI for <span class="gradient">real-world problems.</span></h2>
+
+<p class="intro">Practical projects exploring machine learning, intelligent applications and data-driven problem solving.</p>
+
 <div class="projects">
+
+<!-- GUMA PROJECT -->
+
 <div class="project reveal">
+
 <div class="project-art">
 <svg viewBox="0 0 120 120" fill="none">
 <rect x="10" y="10" width="100" height="100" rx="12" stroke="#68a7ff" stroke-width="2"/>
-<path d="M28 90V65h14v25M52 90V45h14v45M76 90V28h14v62" stroke="#62e3e5" stroke-width="5"/>
+<circle cx="60" cy="40" r="13" stroke="#62e3e5" stroke-width="3"/>
+<path d="M35 85V75C35 62 45 55 60 55C75 55 85 62 85 75V85" stroke="#62e3e5" stroke-width="3"/>
+<path d="M42 96H78" stroke="#68a7ff" stroke-width="3"/>
 </svg>
 </div>
-<h3>AI for small business</h3>
-<p>Exploring accessible AI tools that can help small businesses work smarter and make better use of information.</p>
-<div class="tags"><span class="tag">AI applications</span><span class="tag">Productivity</span></div>
+
+<h3>Guma School AI Assistant</h3>
+
+<p>An AI-powered educational assistant designed to help students access relevant school information through an interactive question-answering system.</p>
+
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">AI</span>
+<span class="tag">NLP</span>
+<span class="tag">Question Answering</span>
 </div>
+
+<a class="project-link" href="https://guma-hs-assistant.onrender.com" target="_blank" rel="noopener noreferrer">Explore project ↗</a>
+
+</div>
+
+<!-- CUSTOMS CLASSIFIER -->
 
 <div class="project reveal">
+
 <div class="project-art">
 <svg viewBox="0 0 120 120" fill="none">
-<path d="M60 8 105 27v30c0 25-17 43-45 55C32 100 15 82 15 57V27L60 8Z" stroke="#62e3e5" stroke-width="3"/>
-<path d="m38 59 15 15 30-33" stroke="#62e3e5" stroke-width="5"/>
+<rect x="10" y="10" width="100" height="100" rx="12" stroke="#68a7ff" stroke-width="2"/>
+<path d="M30 85L48 65L65 75L92 35" stroke="#62e3e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="65" r="5" fill="#62e3e5"/>
+<circle cx="65" cy="75" r="5" fill="#62e3e5"/>
+<circle cx="92" cy="35" r="5" fill="#62e3e5"/>
 </svg>
 </div>
-<h3>Cybersecurity & trust</h3>
-<p>Interested in practical approaches to digital safety, secure experiences and responsible use of technology.</p>
-<div class="tags"><span class="tag">Security</span><span class="tag">Digital trust</span></div>
+
+<h3>Customs Classification Model</h3>
+
+<p>A machine learning project exploring automated classification of customs-related data and the application of computational models to structured information.</p>
+
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">Machine Learning</span>
+<span class="tag">Classification</span>
+<span class="tag">Data</span>
 </div>
+
+<a class="project-link" href="https://github.com/christian-tuyizere/ML" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+
+</div>
+
+<!-- UAIT PROJECT -->
 
 <div class="project reveal">
+
 <div class="project-art">
 <svg viewBox="0 0 120 120" fill="none">
-<rect x="10" y="15" width="100" height="90" rx="12" stroke="#a78bfa" stroke-width="3"/>
-<path d="m48 38 35 22-35 22V38Z" fill="#62e3e5"/>
-<circle cx="60" cy="60" r="48" stroke="#68a7ff" stroke-dasharray="5 6"/>
+<rect x="12" y="15" width="96" height="90" rx="12" stroke="#a78bfa" stroke-width="3"/>
+<path d="M30 38H90M30 55H78M30 72H85" stroke="#62e3e5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="91" cy="85" r="10" stroke="#68a7ff" stroke-width="3"/>
 </svg>
 </div>
-<h3>AI film & storytelling</h3>
-<p>Creating AI-assisted visual content and exploring new ways to bring stories to life through technology.</p>
-<div class="tags"><span class="tag">Creative AI</span><span class="tag">Digital media</span></div>
-<<a href="https://youtu.be rZktmgLkGtk" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:16px;padding:8px 16px;border-radius:20px;background:linear-gradient(110deg,#62e3e5,#68a7ff);color:#07101f;font-weight:700;font-size:.82rem;">▶ Watch The Hills Remember ↗</a>
 
+<h3>UAIT AI Admissions Assistant</h3>
+
+<p>An intelligent admissions information assistant using TF-IDF-based text retrieval to help applicants find relevant information about academic programmes and admissions.</p>
+
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">TF-IDF</span>
+<span class="tag">NLP</span>
+<span class="tag">Information Retrieval</span>
+</div>
 
 </div>
+
 </div>
 </div>
 </section>
+
+<!-- RECOGNITION -->
 
 <section id="recognition">
 <div class="container">
+
 <div class="award reveal">
+
 <div class="medal">🏅</div>
+
 <div>
+
 <div class="kicker">RECOGNITION · 2026</div>
+
 <h2>Silver Prize — AI Digital Content Contest</h2>
-<p>Recognised for the AI-generated video <em>The Hills Remember</em> in the 2026 AI Digital Content Contest hosted by the Embassy of the Republic of Korea in Rwanda.</p>
+
+<p>Recognised for the AI-generated video <em>The Hills Remember</em> in the 2026 AI Digital Content Contest hosted by the Embassy of the Republic of Korea in Rwanda. The recognition highlights creative applications of artificial intelligence in digital storytelling.</p>
+
+<a href="https://youtu.be/rZktmgLkGtk?si=S6I3si93apDbX2FJ" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:16px;padding:8px 16px;border-radius:20px;background:linear-gradient(110deg,#62e3e5,#68a7ff);color:#07101f;font-weight:700;font-size:.82rem;">▶ Watch The Hills Remember ↗</a>
+
 </div>
 </div>
 </div>
 </section>
+
+<!-- CONTACT -->
 
 <section id="contact">
 <div class="container">
+
 <div class="contact reveal">
+
 <div>
-<div class="kicker">START A CONVERSATION</div>
-<h2>Have an idea worth <span class="gradient">building?</span></h2>
-<p>I'm open to connecting with people interested in AI, software, creative technology and meaningful digital projects.</p>
+
+<div class="kicker">RESEARCH · COLLABORATION · OPPORTUNITIES</div>
+
+<h2>Let's explore what's possible with <span class="gradient">AI.</span></h2>
+
+<p>I'm open to connecting with machine learning researchers, deep learning engineers, AI research teams and organizations working on meaningful applications of artificial intelligence.</p>
+
 </div>
-<a class="btn primary" href="mailto:YOUR_EMAIL@example.com?subject=Hello%20Christian">Email me ↗</a>
+
+<a class="btn primary" href="mailto:izerechrix@gmail.com?subject=AI%20Research%20and%20Collaboration">Email me ↗</a>
+
 </div>
 </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
 <div class="container footer">
+
 <span>© <span id="year"></span> Christian Tuyizere · Kigali, Rwanda</span>
+
 <div class="socials">
-<a href="https://www.linkedin.com/in/christian-tuyizere-a89633289/" target="_blank">LinkedIn</a>
-<a href="https://github.com/christian-tuyizere" target="_blank">GitHub</a>
+<a href="mailto:izerechrix@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/christian-tuyizere-a89633289/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/christian-tuyizere" target="_blank" rel="noopener noreferrer">GitHub</a>
 <a href="#home">Back to top ↑</a>
 </div>
+
 </div>
 </footer>
 
 <script>
+
 const menuBtn=document.getElementById("menuBtn");
 const navLinks=document.getElementById("navLinks");
 
@@ -384,6 +550,8 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:0.12});
 
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
 </script>
+
 </body>
 </html>
