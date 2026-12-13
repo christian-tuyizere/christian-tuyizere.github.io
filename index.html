@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d1b">
-<meta name="description" content="Christian Tuyizere — AI practitioner focused on machine learning, deep learning, natural language processing and practical intelligent systems.">
-<title>Christian Tuyizere | Artificial Intelligence</title>
+<meta name="description" content="Christian Tuyizere — AI Engineer exploring machine learning, deep learning, computer vision, natural language processing and practical intelligent systems in Kigali, Rwanda.">
+<title>Christian Tuyizere | AI Engineer</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -42,8 +42,20 @@ nav{
   backdrop-filter:blur(18px);
   border-bottom:1px solid var(--line);
 }
-.logo{font:800 1.4rem Manrope,sans-serif}
+.logo{font:700 .96rem Manrope,sans-serif;letter-spacing:.01em;color:#dce8fa}
 .logo span{color:var(--cyan)}
+.nav-message span{color:var(--cyan)}
+.hero h1{font-size:clamp(3.1rem,6.2vw,5.25rem);margin:20px 0 12px;letter-spacing:-.045em;font-weight:800;color:#f4f7ff}
+.hero-role{font:700 clamp(1.65rem,3.1vw,2.5rem)/1.25 Manrope,sans-serif;color:#dce8fa;margin-bottom:22px}
+.hero .hero-intro{max-width:590px}
+.ai-computer{position:relative;min-height:410px;display:grid;place-items:center;overflow:visible}
+.ai-computer svg{width:100%;height:auto;max-height:430px;filter:drop-shadow(0 28px 24px rgba(0,0,0,.36))}
+.ai-screen-glow{animation:screenGlow 3.8s ease-in-out infinite alternate}
+.ai-data{animation:dataPulse 2.8s ease-in-out infinite alternate;transform-origin:center}
+@keyframes screenGlow{from{opacity:.65}to{opacity:1}}
+@keyframes dataPulse{from{opacity:.55}to{opacity:1}}
+@media(max-width:600px){.logo{font-size:.78rem}.ai-computer{min-height:290px}}
+@media(prefers-reduced-motion:reduce){.ai-screen-glow,.ai-data{animation:none!important}}
 .nav-links{display:flex;gap:28px;color:var(--muted)}
 .nav-links a:hover{color:var(--cyan)}
 .btn{
@@ -94,92 +106,6 @@ h1{font-size:clamp(3rem,6vw,5.5rem);margin:25px 0}
 }
 .float1{top:-22px;right:-15px}
 .float2{bottom:-22px;left:-15px}
-
-/* 3D HERO TYPOGRAPHY */
-.hero-copy{position:relative;z-index:2}
-.hero-greeting{
-  font:600 clamp(1.35rem,2.6vw,2rem) Manrope,sans-serif;
-  color:#dce7f8;
-  letter-spacing:.01em;
-}
-.hero-name{
-  display:block;
-  margin:12px 0 14px;
-  font:800 clamp(2.8rem,6.2vw,5.15rem)/1.08 Manrope,sans-serif;
-  letter-spacing:-.065em;
-  color:#f7f9ff;
-  text-shadow:
-    1px 1px 0 #c5d2e7,
-    2px 2px 0 #9aaecb,
-    3px 3px 0 #7188a8,
-    4px 4px 0 #4c6282,
-    7px 10px 18px rgba(0,0,0,.45);
-}
-.hero-role-line{
-  font:700 clamp(1.35rem,2.7vw,2.05rem)/1.4 Manrope,sans-serif;
-  margin-top:10px;
-  color:#dbe8fb;
-  min-height:2.9em;
-}
-.typewriter{
-  display:inline-block;
-  color:transparent;
-  background:linear-gradient(100deg,#62e3e5,#68a7ff,#b6a2ff);
-  background-clip:text;
-  -webkit-background-clip:text;
-  text-shadow:0 1px 0 rgba(255,255,255,.16),0 7px 22px rgba(98,227,229,.12);
-}
-.type-cursor{
-  display:inline-block;
-  color:var(--cyan);
-  font-weight:400;
-  margin-left:3px;
-  animation:cursorBlink .8s steps(1) infinite;
-}
-@keyframes cursorBlink{50%{opacity:0}}
-.hero-description{margin-top:19px}
-
-/* COMPUTER AI ILLUSTRATION */
-.ai-computer{
-  position:relative;
-  overflow:hidden;
-  min-height:430px;
-  display:grid;
-  place-items:center;
-}
-.ai-computer:before{
-  content:"";
-  position:absolute;
-  width:290px;
-  height:290px;
-  border-radius:50%;
-  background:radial-gradient(circle,rgba(98,227,229,.18),rgba(104,167,255,.08) 48%,transparent 72%);
-  filter:blur(8px);
-}
-.ai-computer svg{
-  position:relative;
-  width:100%;
-  max-width:520px;
-  z-index:1;
-  filter:drop-shadow(0 22px 30px rgba(0,0,0,.28));
-}
-.ai-orbit{
-  transform-origin:250px 190px;
-  animation:orbitSpin 28s linear infinite;
-}
-.ai-pulse{animation:softPulse 3s ease-in-out infinite alternate}
-@keyframes orbitSpin{to{transform:rotate(360deg)}}
-@keyframes softPulse{to{opacity:.45;transform:scale(1.04)}}
-
-@media(max-width:600px){
- .hero-name{font-size:clamp(2.1rem,10vw,3.6rem)}
- .ai-computer{min-height:300px}
- .hero-role-line{min-height:3.2em}
-}
-@media(prefers-reduced-motion:reduce){
- .type-cursor,.ai-orbit,.ai-pulse{animation:none!important}
-}
-
 section{padding:90px 0}
 .kicker{color:var(--cyan);font-size:.8rem;letter-spacing:3px;font-weight:700;margin-bottom:13px}
 .section-title{font-size:clamp(2.2rem,4vw,3.4rem)}
@@ -275,7 +201,7 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 
 <div class="nav-wrap">
 <nav class="container">
-<a class="logo" href="#home">CHRISTIAN<span>.</span></a>
+<a class="logo nav-message" href="#home">Curious about AI? <span>Explore what I'm building.</span></a>
 
 <div class="nav-links" id="navLinks">
 <a href="#about">About</a>
@@ -294,120 +220,94 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 
 <header class="container hero" id="home">
 
-<div class="hero-copy reveal">
+<div class="reveal">
 
-<div class="eyebrow">ARTIFICIAL INTELLIGENCE · MACHINE LEARNING · NLP</div>
+<div class="eyebrow">ARTIFICIAL INTELLIGENCE · MACHINE LEARNING · APPLIED TECHNOLOGY</div>
 
-<div class="hero-greeting">Hello, I am</div>
+<h1>Christian Tuyizere</h1>
 
-<h1 class="hero-name">CHRISTIAN TUYIZERE<span class="gradient">.</span></h1>
+<div class="hero-role">AI Engineer</div>
 
-<div class="hero-role-line">
-I build <span class="typewriter" id="typedRole">Intelligent AI Solutions</span><span class="type-cursor">|</span>
-</div>
-
-<p class="hero-description">I work on practical Artificial Intelligence projects, exploring machine learning, deep learning, natural language processing and data-driven systems that solve real-world problems.</p>
+<p class="hero-intro">Curious about how AI could transform the way we work, learn and solve problems? I explore that question by building intelligent applications and machine learning systems — from customs classification and computer vision to language-based assistants. Take a look at what I'm creating.</p>
 
 <div class="actions">
-<a class="btn primary" href="#work">Explore my AI projects ↗</a>
-<a class="btn secondary" href="#about">More about me</a>
+<a class="btn primary" href="#work">Discover what I'm building ↗</a>
+<a class="btn secondary" href="#about">Get to know my work</a>
 </div>
 
 <div class="facts">
 <span>⌖ Kigali, Rwanda</span>
 <span>✦ Machine Learning & Deep Learning</span>
-<span>◈ Artificial Intelligence</span>
+<span>◈ Practical AI Systems</span>
 </div>
 
 </div>
-
-<!-- AI COMPUTER ILLUSTRATION -->
 
 <div class="art ai-computer reveal">
-<svg viewBox="0 0 520 430" role="img" aria-label="Futuristic computer workstation with an artificial intelligence neural network interface">
+
+<svg viewBox="0 0 560 430" role="img" aria-label="Three-dimensional desktop computer displaying an artificial intelligence neural network">
 <defs>
-  <linearGradient id="screenFill" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#1e4262"/>
-    <stop offset="1" stop-color="#101b35"/>
-  </linearGradient>
-  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#9bdde9"/>
-    <stop offset=".48" stop-color="#5d91c7"/>
-    <stop offset="1" stop-color="#344b78"/>
-  </linearGradient>
-  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#62e3e5"/>
-    <stop offset="1" stop-color="#8f8cff"/>
-  </linearGradient>
-  <filter id="glow">
-    <feGaussianBlur stdDeviation="5" result="b"/>
-    <feMerge>
-      <feMergeNode in="b"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
+  <linearGradient id="monitorFrame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#91c8dc"/><stop offset=".38" stop-color="#456b98"/><stop offset="1" stop-color="#172b49"/></linearGradient>
+  <linearGradient id="monitorSide" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35577d"/><stop offset="1" stop-color="#101d34"/></linearGradient>
+  <linearGradient id="screenBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183f5c"/><stop offset=".55" stop-color="#101d38"/><stop offset="1" stop-color="#0a1328"/></linearGradient>
+  <linearGradient id="stand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cc5d7"/><stop offset=".5" stop-color="#466b94"/><stop offset="1" stop-color="#263d60"/></linearGradient>
+  <linearGradient id="keyboard" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36577c"/><stop offset="1" stop-color="#101b31"/></linearGradient>
+  <linearGradient id="neuralLine"><stop stop-color="#62e3e5"/><stop offset="1" stop-color="#8e8cff"/></linearGradient>
+  <radialGradient id="screenAura"><stop stop-color="#62e3e5" stop-opacity=".2"/><stop offset="1" stop-color="#62e3e5" stop-opacity="0"/></radialGradient>
+  <filter id="softGlow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 
-<!-- Floating orbit and data nodes -->
-<g class="ai-orbit" fill="none" stroke="#62e3e5" stroke-opacity=".42" stroke-width="1.4" stroke-dasharray="5 8">
-  <ellipse cx="260" cy="190" rx="220" ry="145" transform="rotate(-18 260 190)"/>
-  <ellipse cx="260" cy="190" rx="190" ry="125" transform="rotate(35 260 190)"/>
+<!-- Soft light behind the workstation -->
+<ellipse cx="282" cy="210" rx="230" ry="175" fill="url(#screenAura)"/>
+
+<!-- Monitor depth and casing -->
+<path d="M111 58Q111 43 127 43H431Q448 43 448 60V285L470 301Q474 307 464 311L151 329Q137 330 129 320L104 301Q98 296 105 289L111 285Z" fill="url(#monitorSide)" stroke="#638bad" stroke-width="2"/>
+<path d="M111 58Q111 43 127 43H431Q448 43 448 60V285L111 302Z" fill="url(#monitorFrame)" stroke="#a1d9e6" stroke-opacity=".65" stroke-width="2"/>
+<path d="M126 60H430V273L126 286Z" fill="#071326" stroke="#6a9dbd" stroke-width="2"/>
+<path d="M137 71H419V263L137 276Z" fill="url(#screenBg)"/>
+
+<!-- Screen UI -->
+<g class="ai-screen-glow">
+  <path d="M151 87H405" stroke="#53799c" stroke-width="1"/>
+  <circle cx="153" cy="79" r="3" fill="#62e3e5"/><circle cx="164" cy="79" r="3" fill="#68a7ff"/><circle cx="175" cy="79" r="3" fill="#a78bfa"/>
+  <text x="153" y="105" fill="#a9c9e5" font-size="9" font-family="DM Sans,sans-serif" letter-spacing="1.6">INTELLIGENT SYSTEMS / ACTIVE</text>
+  <circle cx="278" cy="175" r="75" fill="url(#screenAura)"/>
+  <g stroke="url(#neuralLine)" stroke-width="2" fill="none">
+    <path d="M278 128L220 164L278 194L336 164L278 128Z"/>
+    <path d="M220 164L220 211L278 244L336 211L336 164"/>
+    <path d="M278 194V244M220 164L278 164L336 164" stroke-opacity=".45"/>
+    <path d="M220 211L187 230M336 211L369 230M220 164L187 145M336 164L369 145" stroke-dasharray="4 5"/>
+  </g>
+  <g fill="#9af4ee" filter="url(#softGlow)">
+    <circle cx="278" cy="128" r="5"/><circle cx="220" cy="164" r="5"/><circle cx="336" cy="164" r="5"/><circle cx="278" cy="194" r="7"/><circle cx="220" cy="211" r="5"/><circle cx="336" cy="211" r="5"/><circle cx="278" cy="244" r="5"/>
+  </g>
+  <g fill="#a8c8e6" font-family="DM Sans,sans-serif" font-size="8" letter-spacing="1"><text x="153" y="251">LEARNING</text><text x="346" y="251">PREDICTION</text></g>
 </g>
 
-<g class="ai-pulse" fill="#62e3e5" filter="url(#glow)">
-  <circle cx="68" cy="115" r="4"/>
-  <circle cx="442" cy="90" r="4"/>
-  <circle cx="420" cy="305" r="3"/>
-  <circle cx="95" cy="315" r="3"/>
+<!-- Monitor chin and stand -->
+<path d="M111 285L448 268V286L111 304Z" fill="#1a304e" stroke="#527b9f" stroke-width="1"/>
+<circle cx="280" cy="292" r="3" fill="#62e3e5"/>
+<path d="M246 304L313 301L326 363L230 369Z" fill="url(#stand)" stroke="#7ca9c4" stroke-width="1.5"/>
+<path d="M206 364L350 357L379 379L174 390L148 377Z" fill="url(#stand)" stroke="#729ab8" stroke-width="1.5"/>
+<path d="M178 377L350 368" stroke="#b3e6ed" stroke-opacity=".55" stroke-width="2"/>
+
+<!-- 3D keyboard in foreground -->
+<path d="M111 354L424 337L492 382L164 410L85 371Z" fill="url(#keyboard)" stroke="#5d85a9" stroke-width="2"/>
+<path d="M111 354L424 337L492 382L164 410Z" fill="#182b48" opacity=".8"/>
+<g stroke="#76a3c4" stroke-width="1" stroke-opacity=".65" fill="none">
+  <path d="M126 361L419 345M139 370L435 354M153 380L452 365M169 390L468 376"/>
+  <path d="M153 359L188 401M191 357L224 397M229 355L261 394M267 353L299 391M305 351L337 388M343 349L375 385M381 347L413 382"/>
 </g>
+<path d="M232 382L329 374L348 386L250 395Z" fill="#254969" stroke="#7cb5ce" stroke-opacity=".7"/>
 
-<!-- Monitor frame -->
-<rect x="83" y="55" width="354" height="247" rx="19" fill="#091326" stroke="url(#metal)" stroke-width="4"/>
-<rect x="97" y="69" width="326" height="218" rx="10" fill="url(#screenFill)" stroke="#365b7b"/>
-
-<path d="M112 84H408" stroke="#416584" stroke-width="1"/>
-<circle cx="122" cy="77" r="3" fill="#62e3e5"/>
-<circle cx="134" cy="77" r="3" fill="#68a7ff"/>
-<circle cx="146" cy="77" r="3" fill="#a78bfa"/>
-
-<!-- AI neural network -->
-<g stroke="url(#neon)" stroke-width="2" fill="none" opacity=".9">
-  <path d="M260 122L193 163L260 198L327 163L260 122Z"/>
-  <path d="M193 163L193 218L260 255L327 218L327 163"/>
-  <path d="M260 198V255"/>
-  <path d="M260 122V198M193 163L260 163L327 163" stroke-opacity=".35"/>
-  <path d="M193 163L160 143M327 163L360 143M193 218L160 238M327 218L360 238" stroke-dasharray="4 5"/>
-</g>
-
-<g fill="#8cf2e9" filter="url(#glow)">
-  <circle cx="260" cy="122" r="6"/>
-  <circle cx="193" cy="163" r="6"/>
-  <circle cx="327" cy="163" r="6"/>
-  <circle cx="260" cy="198" r="7"/>
-  <circle cx="193" cy="218" r="5"/>
-  <circle cx="327" cy="218" r="5"/>
-  <circle cx="260" cy="255" r="5"/>
-</g>
-
-<g fill="#d8e9ff" font-family="DM Sans,sans-serif" font-size="10" letter-spacing="1">
-  <text x="118" y="105">NEURAL NETWORK</text>
-  <text x="315" y="270">AI / CORE</text>
-</g>
-
-<!-- Monitor stand and base -->
-<path d="M230 302H290L305 350H215L230 302Z" fill="url(#metal)" opacity=".85"/>
-<path d="M184 352Q260 337 336 352L359 370Q260 389 161 370L184 352Z" fill="#1b3150" stroke="#5d91c7" stroke-width="2"/>
-<path d="M185 359Q260 347 335 359" stroke="#8ce8ed" stroke-opacity=".65" stroke-width="2" fill="none"/>
-
-<!-- Keyboard -->
-<path d="M132 388L388 388L416 407H104L132 388Z" fill="#142844" stroke="#4a6b91" stroke-width="1.5"/>
-<g stroke="#6b9ac1" stroke-opacity=".65" stroke-width="1">
-  <path d="M143 394H377M132 400H388M169 390V402M194 390V402M219 390V402M244 390V402M269 390V402M294 390V402M319 390V402M344 390V402M369 390V402"/>
-</g>
+<!-- Floating AI data particles -->
+<g class="ai-data" fill="#75e9e6" filter="url(#softGlow)"><circle cx="80" cy="122" r="4"/><circle cx="472" cy="117" r="3.5"/><circle cx="474" cy="283" r="3"/><circle cx="73" cy="284" r="3"/></g>
+<g stroke="#62e3e5" stroke-opacity=".35" stroke-dasharray="3 7" fill="none"><path d="M80 122L125 142M472 117L426 138M474 283L439 270M73 284L112 267"/></g>
 </svg>
 
 <div class="floating float1">✧ Machine Learning</div>
 <div class="floating float2">⌘ Artificial Intelligence</div>
+
 </div>
 </header>
 
@@ -428,11 +328,11 @@ I build <span class="typewriter" id="typedRole">Intelligent AI Solutions</span><
 
 <h3>Machine Learning. Deep Learning. Problem Solving.</h3>
 
-<p>My work and learning journey focus on Artificial Intelligence, with particular interest in machine learning algorithms, neural networks, data processing and model development.</p>
+<p>My work focuses on building and experimenting with practical AI systems, with particular interest in machine learning algorithms, neural networks, computer vision, language technology and data processing.</p>
 
-<p>Through practical projects, I explore how intelligent systems can address challenges in education, business operations and information processing.</p>
+<p>Through hands-on projects, I explore how intelligent systems can address challenges in areas such as customs information, education, cybersecurity and business operations.</p>
 
-<p>I am particularly interested in applied AI research, developing stronger technical foundations and understanding how machine learning models can move from experimentation to useful real-world applications.</p>
+<p>I am interested in applied AI research and in turning promising technical ideas into useful, responsible applications. My work also connects with the growing Rwanda–South Korea relationship in AI education and digital innovation, including recognition from the Embassy of the Republic of Korea in Rwanda.</p>
 
 </div>
 
@@ -513,90 +413,94 @@ I build <span class="typewriter" id="typedRole">Intelligent AI Solutions</span><
 
 <h2 class="section-title">Building AI for <span class="gradient">real-world problems.</span></h2>
 
-<p class="intro">Practical projects exploring machine learning, intelligent applications and data-driven problem solving.</p>
+<p class="intro">A selection of systems and applications I've built or contributed to — spanning machine learning, computer vision, language technology and practical software products.</p>
 
 <div class="projects">
 
-<!-- GUMA PROJECT -->
+<!-- GUMA: CUSTOMS CLASSIFICATION -->
 
 <div class="project reveal">
-
 <div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<rect x="10" y="10" width="100" height="100" rx="12" stroke="#68a7ff" stroke-width="2"/>
-<circle cx="60" cy="40" r="13" stroke="#62e3e5" stroke-width="3"/>
-<path d="M35 85V75C35 62 45 55 60 55C75 55 85 62 85 75V85" stroke="#62e3e5" stroke-width="3"/>
-<path d="M42 96H78" stroke="#68a7ff" stroke-width="3"/>
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<path d="M22 24H98V97H22Z" stroke="#68a7ff" stroke-width="2"/><path d="M34 40H86M34 53H77M34 66H82" stroke="#62e3e5" stroke-width="3" stroke-linecap="round"/><path d="M34 84L50 75L63 81L87 61" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/><circle cx="87" cy="61" r="4" fill="#62e3e5"/>
 </svg>
 </div>
-
-<h3>Guma School AI Assistant</h3>
-
-<p>An AI-powered educational assistant designed to help students access relevant school information through an interactive question-answering system.</p>
-
-<div class="tags">
-<span class="tag">Python</span>
-<span class="tag">AI</span>
-<span class="tag">NLP</span>
-<span class="tag">Question Answering</span>
+<h3>Guma — EAC Customs Classification</h3>
+<p>A two-stage machine learning assistant for customs tariff research. A TF-IDF and SGD classifier predicts the 2-digit HS chapter, then character n-gram similarity ranks relevant 8-digit EAC tariff lines. It is designed as a review aid, not a legally binding classification decision.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">TF-IDF</span><span class="tag">SGD Classifier</span><span class="tag">EAC Tariffs</span></div>
+<a class="project-link" href="https://guma-hs-assistant.onrender.com" target="_blank" rel="noopener noreferrer">Try Guma ↗</a>
+<a class="project-link" href="https://github.com/christian-tuyizere/ML" target="_blank" rel="noopener noreferrer">View source code ↗</a>
 </div>
 
-<a class="project-link" href="https://guma-hs-assistant.onrender.com" target="_blank" rel="noopener noreferrer">Explore project ↗</a>
-
-</div>
-
-<!-- CUSTOMS CLASSIFIER -->
+<!-- WEAPON DETECTION -->
 
 <div class="project reveal">
-
 <div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<rect x="10" y="10" width="100" height="100" rx="12" stroke="#68a7ff" stroke-width="2"/>
-<path d="M30 85L48 65L65 75L92 35" stroke="#62e3e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="48" cy="65" r="5" fill="#62e3e5"/>
-<circle cx="65" cy="75" r="5" fill="#62e3e5"/>
-<circle cx="92" cy="35" r="5" fill="#62e3e5"/>
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<rect x="17" y="17" width="86" height="86" rx="9" stroke="#68a7ff" stroke-width="2"/><path d="M34 34H55V55H34ZM65 65H86V86H65Z" stroke="#62e3e5" stroke-width="3"/><path d="M55 44H86V65M34 76H65V86" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/>
 </svg>
 </div>
-
-<h3>Customs Classification Model</h3>
-
-<p>A machine learning project exploring automated classification of customs-related data and the application of computational models to structured information.</p>
-
-<div class="tags">
-<span class="tag">Python</span>
-<span class="tag">Machine Learning</span>
-<span class="tag">Classification</span>
-<span class="tag">Data</span>
+<h3>Weapon Detection Model</h3>
+<p>A computer vision application built around a fine-tuned YOLO11n object detector. It analyses uploaded images and marks detected objects across four trained classes, with confidence scores, through a Flask web application.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">YOLO11n</span><span class="tag">Computer Vision</span><span class="tag">Flask</span></div>
+<a class="project-link" href="https://weapon-classification-model.onrender.com" target="_blank" rel="noopener noreferrer">Try the application ↗</a>
+<a class="project-link" href="https://github.com/christian-tuyizere/Weapon_classification-model" target="_blank" rel="noopener noreferrer">View source code ↗</a>
 </div>
 
-<a class="project-link" href="https://github.com/christian-tuyizere/ML" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
-
-</div>
-
-<!-- UAIT PROJECT -->
+<!-- UAIT AI ASSISTANT -->
 
 <div class="project reveal">
-
 <div class="project-art">
-<svg viewBox="0 0 120 120" fill="none">
-<rect x="12" y="15" width="96" height="90" rx="12" stroke="#a78bfa" stroke-width="3"/>
-<path d="M30 38H90M30 55H78M30 72H85" stroke="#62e3e5" stroke-width="4" stroke-linecap="round"/>
-<circle cx="91" cy="85" r="10" stroke="#68a7ff" stroke-width="3"/>
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<path d="M20 28Q20 19 30 19H90Q100 19 100 29V76Q100 86 90 86H59L39 101V86H30Q20 86 20 76Z" stroke="#a78bfa" stroke-width="3"/><path d="M36 43H84M36 56H75M36 69H65" stroke="#62e3e5" stroke-width="4" stroke-linecap="round"/>
 </svg>
 </div>
-
-<h3>UAIT AI Admissions Assistant</h3>
-
-<p>An intelligent admissions information assistant using TF-IDF-based text retrieval to help applicants find relevant information about academic programmes and admissions.</p>
-
-<div class="tags">
-<span class="tag">Python</span>
-<span class="tag">TF-IDF</span>
-<span class="tag">NLP</span>
-<span class="tag">Information Retrieval</span>
+<h3>UAIT AI Assistant</h3>
+<p>A bilingual institutional chatbot designed to answer questions about programmes, admissions, fees, deadlines and student life. It uses UAIT website content and a Groq-powered language model, with a FastAPI backend and embeddable chat widget.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LLM</span><span class="tag">English & Korean</span></div>
+<a class="project-link" href="https://github.com/christian-tuyizere/UAIT-AI-Assistant" target="_blank" rel="noopener noreferrer">View source code ↗</a>
 </div>
 
+<!-- SMARTSHELF -->
+
+<div class="project reveal">
+<div class="project-art">
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<path d="M18 42L60 20L102 42V96H18Z" stroke="#68a7ff" stroke-width="2.5"/><path d="M18 42H102M34 42V96M60 42V96M86 42V96" stroke="#62e3e5" stroke-width="2.5"/><path d="M27 57H43V73H27ZM69 57H94V73H69Z" stroke="#a78bfa" stroke-width="2"/>
+</svg>
+</div>
+<h3>SmartShelf — Small Business Management</h3>
+<p>A shop-management application for tracking sales, stock, prices, customer debts and daily profit reports. The cloud-enabled version uses Supabase authentication, PostgreSQL storage and row-level security to separate each shop's data.</p>
+<div class="tags"><span class="tag">Python / Web</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Business Software</span></div>
+<a class="project-link" href="https://github.com/christian-tuyizere/Smartshelf-" target="_blank" rel="noopener noreferrer">View source code ↗</a>
+</div>
+
+<!-- RWANDA WEDDING PLANNER -->
+
+<div class="project reveal">
+<div class="project-art">
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<path d="M60 99S20 73 20 45C20 24 48 17 60 39C72 17 100 24 100 45C100 73 60 99 60 99Z" stroke="#a78bfa" stroke-width="3"/><path d="M34 61H86M43 73H77" stroke="#62e3e5" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</div>
+<h3>Rwanda Wedding Planner</h3>
+<p>A Django-based wedding-planning marketplace MVP for customers and service operators. It includes budget planning, vendor packages, quotations, booking workflows and payment records, with clear controls distinguishing estimates from verified confirmations.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">HTMX</span></div>
+<a class="project-link" href="https://github.com/christian-tuyizere/Rawnda_Wedding_Management" target="_blank" rel="noopener noreferrer">View source code ↗</a>
+</div>
+
+<!-- PHISHING EMAIL CLASSIFIER -->
+
+<div class="project reveal">
+<div class="project-art">
+<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+<rect x="15" y="27" width="90" height="65" rx="8" stroke="#68a7ff" stroke-width="2.5"/><path d="M18 34L60 65L102 34" stroke="#62e3e5" stroke-width="3"/><path d="M60 76L69 84L85 63" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+<h3>Phishing Email Classifier</h3>
+<p>A collaborative mobile-style application that checks email text using a pretrained machine learning classifier. A Flask API handles predictions and stores scan history in SQLite, while a Kivy interface presents the results.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Flask API</span><span class="tag">Kivy · SQLite</span></div>
+<a class="project-link" href="https://github.com/christian-tuyizere/phishing_classifier__group_work" target="_blank" rel="noopener noreferrer">View team project ↗</a>
 </div>
 
 </div>
@@ -621,6 +525,8 @@ I build <span class="typewriter" id="typedRole">Intelligent AI Solutions</span><
 <p>Recognised for the AI-generated video <em>The Hills Remember</em> in the 2026 AI Digital Content Contest hosted by the Embassy of the Republic of Korea in Rwanda. The recognition highlights creative applications of artificial intelligence in digital storytelling.</p>
 
 <a href="https://youtu.be/rZktmgLkGtk?si=S6I3si93apDbX2FJ" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:16px;padding:8px 16px;border-radius:20px;background:linear-gradient(110deg,#62e3e5,#68a7ff);color:#07101f;font-weight:700;font-size:.82rem;">▶ Watch The Hills Remember ↗</a>
+
+<a href="https://uait.ac.rw/news-christian-tuyizere-ai-silver-award-2026.html?lang=en" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:12px;margin-left:8px;padding:8px 16px;border-radius:20px;border:1px solid #62e3e5;color:#62e3e5;font-weight:700;font-size:.82rem;">Read the Official UAIT Announcement ↗</a>
 
 </div>
 </div>
@@ -681,58 +587,6 @@ navLinks.querySelectorAll("a").forEach(link=>{
     navLinks.classList.remove("open");
   });
 });
-
-// Typewriter role animation
-const typedRole=document.getElementById("typedRole");
-
-const roles=[
-  "Intelligent AI Solutions",
-  "Machine Learning Models",
-  "Natural Language Processing",
-  "Data-Driven Systems"
-];
-
-let roleIndex=0;
-let charIndex=roles[0].length;
-let deleting=false;
-
-const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-if(!reducedMotion){
-  function typeRole(){
-    const current=roles[roleIndex];
-
-    if(!deleting){
-      charIndex++;
-      typedRole.textContent=current.slice(0,charIndex);
-
-      if(charIndex>=current.length){
-        deleting=true;
-        setTimeout(typeRole,1500);
-        return;
-      }
-
-      setTimeout(typeRole,75);
-    }else{
-      charIndex--;
-      typedRole.textContent=current.slice(0,charIndex);
-
-      if(charIndex<=0){
-        deleting=false;
-        roleIndex=(roleIndex+1)%roles.length;
-        setTimeout(typeRole,350);
-        return;
-      }
-
-      setTimeout(typeRole,35);
-    }
-  }
-
-  setTimeout(()=>{
-    deleting=true;
-    typeRole();
-  },1800);
-}
 
 document.getElementById("year").textContent=new Date().getFullYear();
 
