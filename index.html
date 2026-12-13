@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d1b">
-<meta name="description" content="Christian Tuyizere — Machine Learning and Deep Learning practitioner specializing in Artificial Intelligence, NLP and intelligent systems in Kigali, Rwanda.">
-<title>Christian Tuyizere | Machine Learning & Deep Learning</title>
+<meta name="description" content="Christian Tuyizere — AI practitioner focused on machine learning, deep learning, natural language processing and practical intelligent systems.">
+<title>Christian Tuyizere | Artificial Intelligence</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -94,6 +94,92 @@ h1{font-size:clamp(3rem,6vw,5.5rem);margin:25px 0}
 }
 .float1{top:-22px;right:-15px}
 .float2{bottom:-22px;left:-15px}
+
+/* 3D HERO TYPOGRAPHY */
+.hero-copy{position:relative;z-index:2}
+.hero-greeting{
+  font:600 clamp(1.35rem,2.6vw,2rem) Manrope,sans-serif;
+  color:#dce7f8;
+  letter-spacing:.01em;
+}
+.hero-name{
+  display:block;
+  margin:12px 0 14px;
+  font:800 clamp(2.8rem,6.2vw,5.15rem)/1.08 Manrope,sans-serif;
+  letter-spacing:-.065em;
+  color:#f7f9ff;
+  text-shadow:
+    1px 1px 0 #c5d2e7,
+    2px 2px 0 #9aaecb,
+    3px 3px 0 #7188a8,
+    4px 4px 0 #4c6282,
+    7px 10px 18px rgba(0,0,0,.45);
+}
+.hero-role-line{
+  font:700 clamp(1.35rem,2.7vw,2.05rem)/1.4 Manrope,sans-serif;
+  margin-top:10px;
+  color:#dbe8fb;
+  min-height:2.9em;
+}
+.typewriter{
+  display:inline-block;
+  color:transparent;
+  background:linear-gradient(100deg,#62e3e5,#68a7ff,#b6a2ff);
+  background-clip:text;
+  -webkit-background-clip:text;
+  text-shadow:0 1px 0 rgba(255,255,255,.16),0 7px 22px rgba(98,227,229,.12);
+}
+.type-cursor{
+  display:inline-block;
+  color:var(--cyan);
+  font-weight:400;
+  margin-left:3px;
+  animation:cursorBlink .8s steps(1) infinite;
+}
+@keyframes cursorBlink{50%{opacity:0}}
+.hero-description{margin-top:19px}
+
+/* COMPUTER AI ILLUSTRATION */
+.ai-computer{
+  position:relative;
+  overflow:hidden;
+  min-height:430px;
+  display:grid;
+  place-items:center;
+}
+.ai-computer:before{
+  content:"";
+  position:absolute;
+  width:290px;
+  height:290px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(98,227,229,.18),rgba(104,167,255,.08) 48%,transparent 72%);
+  filter:blur(8px);
+}
+.ai-computer svg{
+  position:relative;
+  width:100%;
+  max-width:520px;
+  z-index:1;
+  filter:drop-shadow(0 22px 30px rgba(0,0,0,.28));
+}
+.ai-orbit{
+  transform-origin:250px 190px;
+  animation:orbitSpin 28s linear infinite;
+}
+.ai-pulse{animation:softPulse 3s ease-in-out infinite alternate}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes softPulse{to{opacity:.45;transform:scale(1.04)}}
+
+@media(max-width:600px){
+ .hero-name{font-size:clamp(2.1rem,10vw,3.6rem)}
+ .ai-computer{min-height:300px}
+ .hero-role-line{min-height:3.2em}
+}
+@media(prefers-reduced-motion:reduce){
+ .type-cursor,.ai-orbit,.ai-pulse{animation:none!important}
+}
+
 section{padding:90px 0}
 .kicker{color:var(--cyan);font-size:.8rem;letter-spacing:3px;font-weight:700;margin-bottom:13px}
 .section-title{font-size:clamp(2.2rem,4vw,3.4rem)}
@@ -208,17 +294,23 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 
 <header class="container hero" id="home">
 
-<div class="reveal">
+<div class="hero-copy reveal">
 
-<div class="eyebrow">MACHINE LEARNING · DEEP LEARNING · APPLIED AI</div>
+<div class="eyebrow">ARTIFICIAL INTELLIGENCE · MACHINE LEARNING · NLP</div>
 
-<h1>Turning data into <span class="gradient">intelligent solutions.</span></h1>
+<div class="hero-greeting">Hello, I am</div>
 
-<p>I'm <strong>Christian Tuyizere</strong>, an Artificial Intelligence practitioner based in Kigali, Rwanda. My focus is Machine Learning, Deep Learning and intelligent systems. I work with data-driven approaches to explore how machines can learn, recognize patterns and solve real-world problems.</p>
+<h1 class="hero-name">CHRISTIAN TUYIZERE<span class="gradient">.</span></h1>
+
+<div class="hero-role-line">
+I build <span class="typewriter" id="typedRole">Intelligent AI Solutions</span><span class="type-cursor">|</span>
+</div>
+
+<p class="hero-description">I work on practical Artificial Intelligence projects, exploring machine learning, deep learning, natural language processing and data-driven systems that solve real-world problems.</p>
 
 <div class="actions">
 <a class="btn primary" href="#work">Explore my AI projects ↗</a>
-<a class="btn secondary" href="#about">Discover my journey</a>
+<a class="btn secondary" href="#about">More about me</a>
 </div>
 
 <div class="facts">
@@ -229,41 +321,93 @@ footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted)}
 
 </div>
 
-<div class="art reveal">
+<!-- AI COMPUTER ILLUSTRATION -->
 
-<svg viewBox="0 0 500 380" role="img" aria-label="Abstract AI neural network illustration">
+<div class="art ai-computer reveal">
+<svg viewBox="0 0 520 430" role="img" aria-label="Futuristic computer workstation with an artificial intelligence neural network interface">
 <defs>
-<radialGradient id="orb"><stop stop-color="#7cf0e7"/><stop offset=".5" stop-color="#4e9dff" stop-opacity=".5"/><stop offset="1" stop-color="#7969ef" stop-opacity="0"/></radialGradient>
-<linearGradient id="line"><stop stop-color="#65e6e4"/><stop offset="1" stop-color="#8b83ff"/></linearGradient>
+  <linearGradient id="screenFill" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#1e4262"/>
+    <stop offset="1" stop-color="#101b35"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#9bdde9"/>
+    <stop offset=".48" stop-color="#5d91c7"/>
+    <stop offset="1" stop-color="#344b78"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#62e3e5"/>
+    <stop offset="1" stop-color="#8f8cff"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
 </defs>
 
-<circle cx="250" cy="185" r="140" fill="url(#orb)"/>
-
-<g stroke="url(#line)" stroke-width="2" fill="none">
-<path d="M250 185 90 80 50 200 160 320 250 185 370 70 450 200 350 320 250 185"/>
-<path d="M90 80 370 70M50 200 450 200M160 320 350 320M90 80 350 320"/>
-<circle cx="250" cy="185" r="90" stroke-dasharray="5 9"/>
-<circle cx="250" cy="185" r="140" stroke-dasharray="3 12"/>
+<!-- Floating orbit and data nodes -->
+<g class="ai-orbit" fill="none" stroke="#62e3e5" stroke-opacity=".42" stroke-width="1.4" stroke-dasharray="5 8">
+  <ellipse cx="260" cy="190" rx="220" ry="145" transform="rotate(-18 260 190)"/>
+  <ellipse cx="260" cy="190" rx="190" ry="125" transform="rotate(35 260 190)"/>
 </g>
 
-<g fill="#83f0e7">
-<circle cx="250" cy="185" r="13"/>
-<circle cx="90" cy="80" r="7"/>
-<circle cx="50" cy="200" r="7"/>
-<circle cx="160" cy="320" r="7"/>
-<circle cx="370" cy="70" r="7"/>
-<circle cx="450" cy="200" r="7"/>
-<circle cx="350" cy="320" r="7"/>
+<g class="ai-pulse" fill="#62e3e5" filter="url(#glow)">
+  <circle cx="68" cy="115" r="4"/>
+  <circle cx="442" cy="90" r="4"/>
+  <circle cx="420" cy="305" r="3"/>
+  <circle cx="95" cy="315" r="3"/>
 </g>
 
-<text x="30" y="35" fill="#dcecff">IDEAS</text>
-<text x="355" y="35" fill="#dcecff">INTELLIGENCE</text>
-<text x="360" y="360" fill="#dcecff">IMPACT</text>
+<!-- Monitor frame -->
+<rect x="83" y="55" width="354" height="247" rx="19" fill="#091326" stroke="url(#metal)" stroke-width="4"/>
+<rect x="97" y="69" width="326" height="218" rx="10" fill="url(#screenFill)" stroke="#365b7b"/>
+
+<path d="M112 84H408" stroke="#416584" stroke-width="1"/>
+<circle cx="122" cy="77" r="3" fill="#62e3e5"/>
+<circle cx="134" cy="77" r="3" fill="#68a7ff"/>
+<circle cx="146" cy="77" r="3" fill="#a78bfa"/>
+
+<!-- AI neural network -->
+<g stroke="url(#neon)" stroke-width="2" fill="none" opacity=".9">
+  <path d="M260 122L193 163L260 198L327 163L260 122Z"/>
+  <path d="M193 163L193 218L260 255L327 218L327 163"/>
+  <path d="M260 198V255"/>
+  <path d="M260 122V198M193 163L260 163L327 163" stroke-opacity=".35"/>
+  <path d="M193 163L160 143M327 163L360 143M193 218L160 238M327 218L360 238" stroke-dasharray="4 5"/>
+</g>
+
+<g fill="#8cf2e9" filter="url(#glow)">
+  <circle cx="260" cy="122" r="6"/>
+  <circle cx="193" cy="163" r="6"/>
+  <circle cx="327" cy="163" r="6"/>
+  <circle cx="260" cy="198" r="7"/>
+  <circle cx="193" cy="218" r="5"/>
+  <circle cx="327" cy="218" r="5"/>
+  <circle cx="260" cy="255" r="5"/>
+</g>
+
+<g fill="#d8e9ff" font-family="DM Sans,sans-serif" font-size="10" letter-spacing="1">
+  <text x="118" y="105">NEURAL NETWORK</text>
+  <text x="315" y="270">AI / CORE</text>
+</g>
+
+<!-- Monitor stand and base -->
+<path d="M230 302H290L305 350H215L230 302Z" fill="url(#metal)" opacity=".85"/>
+<path d="M184 352Q260 337 336 352L359 370Q260 389 161 370L184 352Z" fill="#1b3150" stroke="#5d91c7" stroke-width="2"/>
+<path d="M185 359Q260 347 335 359" stroke="#8ce8ed" stroke-opacity=".65" stroke-width="2" fill="none"/>
+
+<!-- Keyboard -->
+<path d="M132 388L388 388L416 407H104L132 388Z" fill="#142844" stroke="#4a6b91" stroke-width="1.5"/>
+<g stroke="#6b9ac1" stroke-opacity=".65" stroke-width="1">
+  <path d="M143 394H377M132 400H388M169 390V402M194 390V402M219 390V402M244 390V402M269 390V402M294 390V402M319 390V402M344 390V402M369 390V402"/>
+</g>
 </svg>
 
 <div class="floating float1">✧ Machine Learning</div>
-<div class="floating float2">⌘ Neural Networks & AI</div>
-
+<div class="floating float2">⌘ Artificial Intelligence</div>
 </div>
 </header>
 
@@ -537,6 +681,58 @@ navLinks.querySelectorAll("a").forEach(link=>{
     navLinks.classList.remove("open");
   });
 });
+
+// Typewriter role animation
+const typedRole=document.getElementById("typedRole");
+
+const roles=[
+  "Intelligent AI Solutions",
+  "Machine Learning Models",
+  "Natural Language Processing",
+  "Data-Driven Systems"
+];
+
+let roleIndex=0;
+let charIndex=roles[0].length;
+let deleting=false;
+
+const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if(!reducedMotion){
+  function typeRole(){
+    const current=roles[roleIndex];
+
+    if(!deleting){
+      charIndex++;
+      typedRole.textContent=current.slice(0,charIndex);
+
+      if(charIndex>=current.length){
+        deleting=true;
+        setTimeout(typeRole,1500);
+        return;
+      }
+
+      setTimeout(typeRole,75);
+    }else{
+      charIndex--;
+      typedRole.textContent=current.slice(0,charIndex);
+
+      if(charIndex<=0){
+        deleting=false;
+        roleIndex=(roleIndex+1)%roles.length;
+        setTimeout(typeRole,350);
+        return;
+      }
+
+      setTimeout(typeRole,35);
+    }
+  }
+
+  setTimeout(()=>{
+    deleting=true;
+    typeRole();
+  },1800);
+}
 
 document.getElementById("year").textContent=new Date().getFullYear();
 
